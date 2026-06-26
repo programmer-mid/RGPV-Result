@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background:#eef3f7;
+}
+
+/* ===========================
+        HEADER
+=========================== */
+
+.top-header{
+    width:100%;
+    background:#5b88c6;
+    display:flex;
+    align-items:center;
+    padding:18px 30px;
+}
+
+.logo-area{
+    width:120px;
+    display:flex;
+    justify-content:center;
+}
+
+.logo{
+    width:85px;
+    height:85px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:42px;
+    border:3px solid #ddd;
+}
+
+.heading-area{
+    flex:1;
+    text-align:center;
+}
+
+.heading-area h1{
+    color:#082567;
+    font-size:34px;
+    margin-bottom:8px;
+}
+
+.heading-area h3{
+    color:#8b0000;
+    font-weight:normal;
+}
+
+.red-line{
+    height:5px;
+    background:#b91c1c;
+}
+
+/* ===========================
+        MAIN BOX
+=========================== */
+
+.page{
+    width:900px;
+    margin:35px auto;
+    background:white;
+    border:1px solid #cfcfcf;
+}
+
+.title-bar{
+    background:#d8edf8;
+    color:#003366;
+    font-size:22px;
+    font-weight:bold;
+    text-align:center;
+    padding:14px;
+    border-bottom:1px solid #c7dce8;
+}
+
+/* ===========================
+        TABLE
+=========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+tr{
+    border-bottom:1px solid #e2e2e2;
+}
+
+td{
+    padding:18px;
+}
+
+.label{
+    width:260px;
+    background:#f6f6f6;
+    font-weight:bold;
+    color:#333;
+}
+
+/* ===========================
+        INPUTS
+=========================== */
+
+input[type=text],
+select{
+
+    width:100%;
+    padding:11px;
+    font-size:15px;
+
+    border:1px solid #b8b8b8;
+    outline:none;
+
+}
+
+input[type=text]:focus,
+select:focus{
+
+    border-color:#5b88c6;
+
+}
+
+/* ===========================
+        RADIO
+=========================== */
+
+input[type=radio]{
+
+    margin-right:6px;
+
+}
+
+/* ===========================
+        CAPTCHA
+=========================== */
+
+.captcha-box{
+
+    width:280px;
+    height:80px;
+
+    border:2px dashed #888;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#fafafa;
+
+}
+
+#captchaText{
+
+    font-size:42px;
+
+    letter-spacing:7px;
+
+    font-weight:bold;
+
+    color:#1f2937;
+
+    user-select:none;
+
+    transform:rotate(-4deg);
+
+}
+
+/* ===========================
+        BUTTON
+=========================== */
+
+button{
+
+    background:#1d4ed8;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 32px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    border-radius:3px;
+
+}
+
+button:hover{
+
+    background:#163ea9;
+
+}
+
+/* ===========================
+        FOOTER
+=========================== */
+
+.footer{
+
+    margin-top:25px;
+
+    background:#2f5fa7;
+
+    color:white;
+
+    text-align:center;
+
+    padding:16px;
+
+    font-size:15px;
+
+}
